@@ -1,0 +1,32 @@
+{
+  "name": "@is-(unknown)/is-negative-zero",
+  "version": "1.0.0",
+  "description": "Is this value -0? === will lie to you",
+  "homepage": "https://github.com/10xly/is-negative-zero#readme",
+  "bugs": {
+    "url": "https://github.com/10xly/is-negative-zero/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/10xly/is-negative-zero.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@10xly/strict-equals": "^1.0.1",
+    "@characters/slash": "^2.1.0",
+    "@rightpad/concat": "^1.0.0",
+    "es-logical-and-operator": "^1.0.0",
+    "infinities": "^1.0.1",
+    "integer-value-positive-one": "^1.0.2",
+    "integer-value-positive-zero": "^1.0.2",
+    "javascript-interpreter": "^1.0.0",
+    "the-letter-space": "^1.0.1",
+    "use-unused-vars": "^1.0.1"
+  }
+}
